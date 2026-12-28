@@ -1,0 +1,11 @@
+{
+  "formato": 1,
+  "id": "abogado-del-diablo",
+  "nombre": "Abogado del diablo",
+  "descripcion": "Busca el fallo de tu plan antes de que lo pagues.",
+  "version": "1.0.1",
+  "autor": "Sergi Mas Sabatés",
+  "licencia": "MIT",
+  "permisos": ["chat.proponer", "chat.skills"],
+  "skills": ["atacar-plan"]
+}
